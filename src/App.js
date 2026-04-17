@@ -4,7 +4,6 @@ import './App.css';
 function App() {
   const [display, setDisplay] = useState("");
   const [fvalue, setFvalue] = useState("");
-  const [_, setSvalue] = useState("");
   const [operator, setOperator] = useState("");
 
   const calcu = (e) => {
@@ -66,14 +65,12 @@ function App() {
         setDisplay(result.toString());
         setFvalue("");
         setOperator("");
-        setSvalue("");
       }
     }
 
     else if (value === "ac") {
       setFvalue("");
       setDisplay("");
-      setSvalue("");
       setOperator("");
     }
 
