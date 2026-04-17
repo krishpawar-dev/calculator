@@ -4,7 +4,7 @@ import './App.css';
 function App() {
   const [display, setDisplay] = useState("");
   const [fvalue, setFvalue] = useState("");
-  const [svalue, setSvalue] = useState("");
+  const [_, setSvalue] = useState("");
   const [operator, setOperator] = useState("");
 
   const calcu = (e) => {
